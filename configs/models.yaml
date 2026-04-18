@@ -1,0 +1,7 @@
+llm:
+  provider: multimodal_llm
+  model_name: your-llm-model
+
+diffusion:
+  provider: diffusion_model
+  model_name: your-diffusion-model

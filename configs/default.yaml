@@ -1,0 +1,16 @@
+pipeline:
+  num_candidates: 4
+  top_k: 1
+  min_accept_score: 0.80
+  enable_refinement: true
+  max_refinements: 2
+
+generation:
+  width: 1024
+  height: 1024
+  steps: 30
+  guidance_scale: 7.5
+  seed: null
+
+logging:
+  level: INFO
